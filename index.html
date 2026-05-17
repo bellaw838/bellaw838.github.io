@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WordChoice — Coming Soon</title>
+<style>
+  :root {
+    --bg: #FAF7F0;
+    --text: #2A1F12;
+    --muted: #6B5B47;
+    --accent: #B45309;
+    --border: #E5DDD0;
+    --link: #92400E;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, "Segoe UI", "Helvetica Neue", "PingFang SC", sans-serif;
+    line-height: 1.6;
+    font-size: 17px;
+    min-height: 100vh;
+  }
+  .page {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 80px 28px;
+    text-align: center;
+  }
+  .logo {
+    font-family: "Playfair Display", Georgia, serif;
+    font-weight: 900;
+    font-size: 80px;
+    color: var(--text);
+    margin-bottom: 6px;
+    line-height: 1;
+    letter-spacing: -2px;
+  }
+  .sparkle { color: var(--accent); }
+  h1 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 32px;
+    margin: 28px 0 8px;
+    font-weight: 700;
+  }
+  .tagline {
+    color: var(--muted);
+    font-size: 19px;
+    margin: 0 0 36px;
+  }
+  .pitch {
+    background: #FFFFFF;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px 28px;
+    margin: 36px 0;
+    text-align: left;
+    font-size: 16px;
+    line-height: 1.7;
+  }
+  .pitch strong { color: var(--text); }
+  .links {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 36px;
+  }
+  .link-btn {
+    display: inline-block;
+    padding: 12px 22px;
+    background: #FFFFFF;
+    color: var(--link);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    transition: background 0.15s;
+  }
+  .link-btn:hover { background: #FEF3C7; }
+  footer {
+    margin-top: 64px;
+    color: var(--muted);
+    font-size: 13.5px;
+  }
+  .badge {
+    display: inline-block;
+    background: #FEF3C7;
+    color: #92400E;
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    margin-bottom: 14px;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="badge">Coming soon to the App Store</div>
+
+  <div class="logo">W<span class="sparkle">✦</span></div>
+
+  <h1>WordChoice</h1>
+  <p class="tagline">Boring words → power words.</p>
+
+  <div class="pitch">
+    <p>Most student essays lose marks the same way: not on grammar, not on argument, but on <strong>weak word choice</strong>.</p>
+    <p>WordChoice is a context-based thesaurus designed for the specific words students actually overuse — <em>said</em>, <em>very</em>, <em>good</em>, <em>nice</em>, <em>important</em>, <em>thing</em> — and shows the stronger choice for each specific mood, emotion, or situation.</p>
+    <p>Free. Offline. No accounts. No ads. No tracking.</p>
+  </div>
+
+  <div class="links">
+    <a class="link-btn" href="privacy.html">Privacy Policy</a>
+  </div>
+
+  <footer>
+    Built by a student in Shanghai · paul_wl@hotmail.com
+  </footer>
+
+</div>
+</body>
+</html>
